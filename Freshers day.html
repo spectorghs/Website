@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swagatham 2025</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&family=Ms+Madi&family=Water+Brush&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(to bottom, #000000, #200000 80%);
+            color: #fff;
+            min-height: 100vh;
+            overflow-x: hidden;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .container {
+            max-width: 800px;
+            width: 100%;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .department {
+            text-align: center;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: #ff5252;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .main-heading {
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        
+        .swaga-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+        
+        .swaga-text {
+            font-family: 'Water Brush', cursive;
+            font-size: 5.5rem;
+            color: #ff0000;
+            text-shadow: 0 0 10px rgba(255, 0, 0, 0.7);
+            line-height: 1;
+        }
+        
+        .tham-text {
+            font-family: 'Water Brush', cursive;
+            font-size: 5.5rem;
+            color: #ff0000;
+            font-style: italic;
+            text-shadow: 0 0 10px rgba(255, 0, 0, 0.7);
+        }
+        
+        .year-text {
+            font-size: 2.5rem;
+            color: #fff;
+            letter-spacing: 5px;
+        }
+        
+        .content {
+            background: rgba(0, 0, 0, 0.7);
+            border: 2px solid #ff0000;
+            border-radius: 15px;
+            padding: 30px;
+            margin: 30px auto;
+            text-align: center;
+            max-width: 600px;
+            box-shadow: 0 0 20px rgba(255, 0, 0, 0.3);
+        }
+        
+        .instructions {
+            margin-bottom: 30px;
+            line-height: 1.6;
+            color: #ffcccc;
+        }
+        
+        .task-button {
+            background: linear-gradient(to bottom, #ff0000, #800000);
+            color: white;
+            border: none;
+            padding: 15px 50px;
+            font-size: 1.3rem;
+            border-radius: 50px;
+            cursor: pointer;
+            margin: 20px 0;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(255, 0, 0, 0.4);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .task-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(255, 0, 0, 0.6);
+        }
+        
+        .task-button:active {
+            transform: translateY(1px);
+        }
+        
+        .task-display {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 25px;
+            border-radius: 12px;
+            margin-top: 30px;
+            min-height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            border: 1px solid #ff5252;
+            color: #ff9999;
+            text-align: center;
+            line-height: 1.5;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 40px;
+            font-size: 0.9rem;
+            opacity: 0.8;
+            color: #ff9999;
+        }
+        
+        .decoration {
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            z-index: -1;
+            opacity: 0.3;
+        }
+        
+        .decoration:nth-child(1) {
+            top: 50px;
+            left: 5%;
+            background: radial-gradient(circle, #ff0000 0%, transparent 70%);
+        }
+        
+        .decoration:nth-child(2) {
+            top: 300px;
+            right: 10%;
+            width: 150px;
+            height: 150px;
+            background: radial-gradient(circle, #ff0000 0%, transparent 70%);
+        }
+        
+        .decoration:nth-child(3) {
+            bottom: 100px;
+            left: 10%;
+            width: 100px;
+            height: 100px;
+            background: radial-gradient(circle, #ff0000 0%, transparent 70%);
+        }
+        
+        @media (max-width: 768px) {
+            .swaga-text {
+                font-size: 4rem;
+            }
+            
+            .tham-text {
+                font-size: 3.5rem;
+            }
+            
+            .year-text {
+                font-size: 2rem;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+            
+            .task-button {
+                padding: 12px 40px;
+                font-size: 1.1rem;
+            }
+            
+            .task-display {
+                font-size: 1.2rem;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="decoration"></div>
+    <div class="decoration"></div>
+    <div class="decoration"></div>
+    
+    <div class="container">
+        <div class="department">Department of Electrical and Electronics Engineering</div>
+        
+        <div class="main-heading">
+            <div class="swaga-container">
+                <div class="swaga-text">Swaga</div>
+                <div class="tham-text">തം</div>
+            </div>
+            <div class="year-text">2025</div>
+        </div>
+        
+        <div class="content">
+            <div class="instructions">
+                <p>Welcome to Swagatham 2025! You've successfully scanned your QR code.</p>
+                <p>Click the button below to receive your unique task for the event.</p>
+                <p>All the Best!</p>
+            </div>
+            
+            <button class="task-button" id="task-button">GET YOUR TASK</button>
+            
+            <div class="task-display" id="task-display">
+                Your unique task will appear here
+            </div>
+        </div>
+        
+        <footer>
+            <p>Swagatham 2025 | Electrical and Electronics Engineering</p>
+            <p>© 2025 All Rights Reserved</p>
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const taskButton = document.getElementById('task-button');
+            const taskDisplay = document.getElementById('task-display');
+            
+            // List of 15 unique tasks
+            const tasks = [
+                "Introduce yourself to 5 new people and learn their names",
+                "Take a selfie with the event organizer",
+                "Perform a 30-second dance in the center of the room",
+                "Find someone with the same birth month and take a photo together",
+                "Compliment 3 people genuinely",
+                "Learn and recite a fun fact about our college",
+                "Sing a line from your favorite song loudly",
+                "Find the person with the most interesting hobby and learn about it",
+                "Create a handshake with someone you just met",
+                "Tell a joke that makes at least 3 people laugh",
+                "Draw a quick portrait of the person next to you",
+                "Find someone who has a hidden talent and ask them to demonstrate",
+                "Memorize and recall the names of 10 people you met today",
+                "Lead a group cheer for your department",
+                "Share your most anticipated thing about college life"
+            ];
+            
+            // Track which tasks have been assigned
+            let assignedTasks = [];
+            
+            // Assign task to student
+            taskButton.addEventListener('click', function() {
+                // Find an unassigned task
+                let availableTasks = tasks.filter((_, index) => !assignedTasks.includes(index));
+                
+                if (availableTasks.length === 0) {
+                    taskDisplay.textContent = "All tasks have been assigned!";
+                    return;
+                }
+                
+                // Assign a random task from available tasks
+                const randomIndex = Math.floor(Math.random() * availableTasks.length);
+                const taskIndex = tasks.indexOf(availableTasks[randomIndex]);
+                const task = availableTasks[randomIndex];
+                
+                // Record the assignment
+                assignedTasks.push(taskIndex);
+                
+                // Display the task with styling
+                taskDisplay.innerHTML = `<span style="color:#ff5252">Your Task:</span> ${task}`;
+            });
+        });
+    </script>
+</body>
+</html>
